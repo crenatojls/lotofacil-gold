@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOTOFÁCIL GOLD – O Segredo da Lotofácil</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#111827">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lotofácil Gold">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0f7ff',
+              100: '#d9eafd',
+              200: '#bcd8fc',
+              300: '#90bcf9',
+              400: '#5D5CDE', /* Primary interaction color */
+              500: '#4a49d1',
+              600: '#3f37c9',
+              700: '#372fa4',
+              800: '#2c2884',
+              900: '#282570',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @keyframes pulse-bg {
+      0%, 100% { background-color: rgba(251, 191, 36, 0.1); }
+      50% { background-color: rgba(251, 191, 36, 0.3); }
+    }
+    .loading-pulse {
+      animation: pulse-bg 1.5s infinite;
+    }
+    .number-bar {
+      transition: height 0.5s ease;
+    }
+  </style>
+</head>
+<body class="transition-colors duration-200 bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+
+  <!-- Tema escuro fixo -->
+  <script>
+    document.documentElement.classList.add('dark');
+  </script>
+
+  <div class="container mx-auto px-4 py-6 max-w-xl">
+    <header class="text-center mb-6">
+      <img src="data:image/png;base64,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" alt="Baú de ouro" class="mx-auto h-24 w-auto mb-2">
+      <h1 class="text-3xl md:text-4xl font-extrabold tracking-wider text-[#fbbf24]" style="text-shadow: 0 0 14px rgba(251, 191, 36, 0.35);">LOTOFÁCIL GOLD</h1>
+      <p class="mt-1 text-xs md:text-sm uppercase tracking-[0.3em] text-gray-300">O Segredo da Lotofácil</p>
+    </header>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="fixed top-4 right-4 left-4 md:left-auto max-w-sm p-4 rounded-lg shadow-lg transition-all duration-300 transform translate-y-[-100px] opacity-0 z-50 bg-white dark:bg-gray-800 border-l-4 border-[#fbbf24]">
+      <div class="flex items-center">
+        <div class="flex-shrink-0">
+          <svg class="w-5 h-5 text-[#fbbf24]" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path>
+          </svg>
+        </div>
+        <div class="ml-3">
+          <p id="notification-msg" class="text-sm font-medium"></p>
+        </div>
+        <div class="ml-auto pl-3">
+          <button onclick="hideNotification()" class="rounded-md text-gray-400 hover:text-gray-500 focus:outline-none">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mb-6 bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md">
+      <h2 class="text-lg font-semibold mb-3">Escolha sua estratégia:</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <button onclick="setStrategy(5)" id="strategy-5" class="p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#fbbf24] text-sm md:text-base border-2 border-transparent transition-all">
+          ERRE 5<br><small>350 jogos</small>
+        </button>
+        <button onclick="setStrategy(6)" id="strategy-6" class="p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#fbbf24] text-sm md:text-base border-2 border-transparent transition-all">
+          ERRE 6<br><small>110 jogos</small>
+        </button>
+        <button onclick="setStrategy(7)" id="strategy-7" class="p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#fbbf24] text-sm md:text-base border-2 border-transparent transition-all">
+          ERRE 7<br><small>24 jogos</small>
+        </button>
+        <button onclick="setStrategy(8)" id="strategy-8" class="p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#fbbf24] text-sm md:text-base border-2 border-transparent transition-all">
+          ERRE 8<br><small>8 jogos</small>
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md mb-6">
+      <h2 class="text-lg font-semibold mb-3">Selecione <span id="strategy-count">5</span> números para excluir:</h2>
+      <div class="grid-numbers" id="grid"></div>
+      <div class="text-sm mt-2 text-gray-600 dark:text-gray-400 text-center">
+        <span id="selection-count">0</span>/<span id="strategy-count2">5</span> números selecionados
+      </div>
+    </div>
+
+    <div class="flex flex-row space-x-3">
+      <button onclick="gerarJogos()" id="btn-gerar" class="flex-1 bg-[#fbbf24] hover:bg-[#f59e0b] text-[#111827] py-3 px-4 rounded-lg font-medium focus:outline-none focus:ring-2 focus:ring-[#fbbf24] focus:ring-offset-2">
+        Gerar Jogos
+      </button>
+      <button onclick="downloadTxt()" id="btn-download" class="flex-1 bg-[#fbbf24] hover:bg-[#f59e0b] text-[#111827] py-3 px-4 rounded-lg font-medium focus:outline-none focus:ring-2 focus:ring-[#fbbf24] focus:ring-offset-2">
+        Baixar .txt
+      </button>
+    </div>
+    
+    <!-- Help Button and Modal -->
+    <button 
+      onclick="toggleHelp()" 
+      class="mt-3 flex items-center justify-center mx-auto text-sm text-white hover:text-[#fbbf24] focus:outline-none"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+      Como funciona?
+    </button>
+    
+    <div id="help-modal" class="fixed inset-0 z-50 hidden overflow-y-auto">
+      <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+        <div class="fixed inset-0 transition-opacity" aria-hidden="true">
+          <div class="absolute inset-0 bg-gray-500 opacity-75 dark:bg-gray-900 dark:opacity-75"></div>
+        </div>
+        <div class="inline-block align-bottom bg-white dark:bg-gray-800 rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full">
+          <div class="bg-white dark:bg-gray-800 px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+            <div class="sm:flex sm:items-start">
+              <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left">
+                <h3 class="text-lg leading-6 font-medium text-gray-900 dark:text-white" id="modal-title">
+                  Como funciona o Lotofácil GOLD
+                </h3>
+                <div class="mt-2">
+                  <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">
+                    Este aplicativo usa estratégias matemáticas para gerar jogos da Lotofácil com alta probabilidade de acertos.
+                  </p>
+                  <div class="mb-3">
+                    <h4 class="font-bold text-sm text-gray-700 dark:text-gray-300">Escolha uma estratégia:</h4>
+                    <ul class="list-disc pl-5 text-sm text-gray-500 dark:text-gray-400">
+                      <li><strong>ERRE 5</strong>: Exclui 5 números e gera 350 jogos</li>
+                      <li><strong>ERRE 6</strong>: Exclui 6 números e gera 110 jogos</li>
+                      <li><strong>ERRE 7</strong>: Exclui 7 números e gera 24 jogos</li>
+                      <li><strong>ERRE 8</strong>: Exclui 8 números e gera 8 jogos</li>
+                    </ul>
+                  </div>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Após escolher a estratégia, selecione exatamente o número correspondente de dezenas para excluir e clique em "Gerar Jogos".
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-gray-50 dark:bg-gray-700 px-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
+            <button type="button" onclick="toggleHelp()" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-[#fbbf24] text-base font-medium text-[#111827] hover:bg-[#f59e0b] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#fbbf24] sm:ml-3 sm:w-auto sm:text-sm">
+              Entendi
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="result-container" class="mt-6 bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md transition-all duration-200 opacity-0 h-0 overflow-hidden">
+      <h2 class="text-lg font-semibold mb-2">Jogos Gerados:</h2>
+      <div id="loading" class="py-8 text-center">
+        <div class="loading-pulse rounded-lg inline-block px-4 py-2">Gerando jogos...</div>
+      </div>
+      
+      <div class="flex flex-col md:flex-row md:space-x-2 mb-4">
+        <button onclick="copyToClipboard()" class="flex items-center justify-center px-3 py-2 mb-4 md:mb-0 rounded-md bg-gray-200 hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600 text-sm font-medium">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+          </svg>
+          Copiar Jogos
+        </button>
+        <button onclick="toggleStats()" class="flex items-center justify-center px-3 py-2 rounded-md bg-gray-200 hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600 text-sm font-medium">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+          </svg>
+          Ver Estatísticas
+        </button>
+      </div>
+      
+      <div id="stats-container" class="hidden mb-4 p-3 bg-gray-100 dark:bg-gray-900 rounded-lg">
+        <h3 class="text-sm font-medium mb-2">Frequência dos números nos jogos gerados:</h3>
+        <div class="overflow-x-auto">
+          <div id="stats-chart" class="h-[200px] flex items-end space-x-1 min-w-[600px] pb-2"></div>
+        </div>
+      </div>
+      
+      <div id="result" class="overflow-auto max-h-96"></div>
+    </div>
+  </div>
+
+  <script>
+    let strategy = 5;
+    let selected = [];
+    let currentGames = []; // Store current generated games
+
+    const matrizesPorEstrategia = {
+      5: [
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 18],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 16, 17, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17, 18, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15, 18, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 14, 15, 17, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 15, 16, 17, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15, 17, 18],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15, 16, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 11, 13, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 8, 12, 13, 14, 15, 17, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 17, 20],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 15, 16, 17, 18],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 14, 15, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 15, 16, 18, 20],
+    [1, 2, 3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 17, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 14, 16, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 10, 12, 13, 14, 15, 16, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 10, 13, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 7, 11, 14, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 18, 20],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 15, 16, 18],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 16, 19, 20],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 16, 20],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 14, 15, 16, 17, 19],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 14, 16, 17, 18, 20],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 15, 16, 18, 19],
+    [1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14, 16, 17, 20],
+    [1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 14, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 8, 9, 11, 13, 14, 16, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 8, 9, 13, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15, 19, 20],
+    [1, 2, 3, 4, 5, 6, 8, 10, 11, 13, 15, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 8, 10, 12, 13, 14, 16, 17, 19, 20],
+    [1, 2, 3, 4, 5, 6, 8, 11, 12, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 16, 18, 19, 20],
+    [1, 2, 3, 4, 5, 6, 9, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 3, 4, 5, 6, 11, 12, 13, 14, 15, 16, 17, 19, 20],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 17, 18],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 15, 16, 18, 19],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15, 16, 18],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 16, 19, 20],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 14, 15, 16, 17, 20],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 14, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 14, 15, 16, 17, 19],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 14, 16, 17, 18, 20],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 14, 15, 16, 18, 19, 20],
+    [1, 2, 3, 4, 5, 7, 8, 9, 11, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, 18, 19, 20],
+    [1, 2, 3, 4, 5, 7, 8, 10, 11, 12, 14, 16, 17, 19, 20],
+    [1, 2, 3, 4, 5, 7, 8, 11, 13, 14, 15, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 7, 8, 12, 13, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 7, 9, 11, 12, 13, 14, 15, 16, 18, 20],
+    [1, 2, 3, 4, 5, 7, 9, 11, 13, 14, 15, 16, 17, 19, 20],
+    [1, 2, 3, 4, 5, 7, 10, 11, 12, 13, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 16, 17, 18, 20],
+    [1, 2, 3, 4, 5, 8, 9, 11, 12, 13, 15, 16, 17, 19, 20],
+    [1, 2, 3, 4, 5, 8, 10, 11, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 19, 20],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 15, 16, 18, 20],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15, 17, 19],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 17, 18, 20],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 13, 14, 15, 17, 20],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 13, 15, 16, 17, 18],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 13, 14, 15, 18, 19, 20],
+    [1, 2, 3, 4, 6, 7, 8, 9, 12, 13, 14, 15, 17, 18, 19],
+    [1, 2, 3, 4, 6, 7, 8, 9, 12, 13, 14, 16, 17, 18, 19],
+    [1, 2, 3, 4, 6, 7, 8, 10, 11, 12, 14, 15, 16, 19, 20],
+    [1, 2, 3, 4, 6, 7, 8, 10, 11, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 6, 7, 8, 10, 12, 13, 14, 16, 18, 19, 20],
+    [1, 2, 3, 4, 6, 7, 8, 11, 12, 13, 15, 17, 18, 19, 20],
+    [1, 2, 3, 4, 6, 7, 8, 13, 14, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 16, 17, 18, 20],
+    [1, 2, 3, 4, 6, 7, 9, 11, 12, 13, 15, 16, 17, 19, 20],
+    [1, 2, 3, 4, 6, 7, 9, 11, 12, 14, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 6, 7, 10, 11, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19],
+    [1, 2, 3, 4, 6, 8, 9, 11, 12, 13, 14, 15, 16, 18, 20],
+    [1, 2, 3, 4, 6, 8, 9, 11, 13, 14, 15, 16, 17, 19, 20],
+    [1, 2, 3, 4, 6, 8, 10, 11, 12, 13, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 6, 9, 10, 12, 14, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 16, 18, 19, 20],
+    [1, 2, 3, 4, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 3, 4, 7, 8, 11, 12, 13, 14, 15, 16, 17, 19, 20],
+    [1, 2, 3, 4, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20],
+    [1, 2, 3, 4, 7, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19],
+    [1, 2, 3, 4, 7, 9, 10, 11, 13, 14, 15, 16, 18, 19, 20],
+    [1, 2, 3, 4, 8, 9, 10, 11, 12, 14, 15, 17, 18, 19, 20],
+    [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18],
+    [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 16, 17, 19],
+    [1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 14, 16, 17, 19, 20],
+    [1, 2, 3, 5, 6, 7, 8, 9, 10, 13, 14, 17, 18, 19, 20],
+    [1, 2, 3, 5, 6, 7, 8, 9, 12, 14, 15, 16, 17, 18, 20],
+    [1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 19, 20],
+    [1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 14, 15, 17, 18, 19],
+    [1, 2, 3, 5, 6, 7, 8, 10, 11, 13, 14, 15, 16, 17, 18],
+    [1, 2, 3, 5, 6, 7, 8, 10, 11, 13, 14, 15, 16, 18, 20],
+    [1, 2, 3, 5, 6, 7, 8, 11, 12, 13, 14, 16, 17, 18, 20],
+    [1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19],
+    [1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 15, 17, 18, 19, 20],
+    [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19],
+    [1, 2, 3, 5, 6, 7, 9, 10, 13, 14, 15, 16, 17, 19, 20],
+    [1, 2, 3, 5, 6, 7, 9, 11, 12, 13, 14, 15, 18, 19, 20],
+    [1, 2, 3, 5, 6, 7, 10, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 20],
+    [1, 2, 3, 5, 6, 8, 9, 10, 11, 13, 14, 15, 17, 19, 20],
+    [1, 2, 3, 5, 6, 8, 9, 10, 11, 13, 15, 16, 18, 19, 20],
+    [1, 2, 3, 5, 6, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 5, 6, 8, 9, 11, 12, 13, 16, 17, 18, 19, 20],
+    [1, 2, 3, 5, 6, 8, 9, 12, 13, 14, 15, 16, 18, 19, 20],
+    [1, 2, 3, 5, 6, 8, 10, 11, 12, 13, 14, 15, 17, 18, 20],
+    [1, 2, 3, 5, 6, 9, 10, 11, 13, 14, 16, 17, 18, 19, 20],
+    [1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 19],
+    [1, 2, 3, 5, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 5, 7, 8, 9, 10, 12, 15, 16, 17, 18, 19, 20],
+    [1, 2, 3, 5, 7, 8, 9, 11, 12, 14, 15, 16, 18, 19, 20],
+    [1, 2, 3, 5, 7, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 5, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19, 20],
+    [1, 2, 3, 5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 2, 3, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 19, 20],
+    [1, 2, 3, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 19],
+    [1, 2, 3, 6, 7, 8, 9, 10, 12, 13, 15, 17, 18, 19, 20],
+    [1, 2, 3, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 20],
+    [1, 2, 3, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17, 19, 20],
+    [1, 2, 3, 6, 7, 9, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 2, 3, 6, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 7, 8, 9, 10, 11, 13, 14, 16, 17, 18, 19, 20],
+    [1, 2, 3, 7, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 17, 18, 19],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 16, 19, 20],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 17, 19],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 19],
+    [1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 16, 17, 19, 20],
+    [1, 2, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 18],
+    [1, 2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 17, 18, 20],
+    [1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 18, 20],
+    [1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 17, 18, 20],
+    [1, 2, 4, 5, 6, 7, 9, 10, 11, 14, 16, 17, 18, 19, 20],
+    [1, 2, 4, 5, 6, 7, 9, 10, 12, 13, 15, 16, 17, 19, 20],
+    [1, 2, 4, 5, 6, 7, 9, 10, 13, 14, 15, 16, 17, 18, 20],
+    [1, 2, 4, 5, 6, 7, 9, 11, 12, 14, 15, 16, 18, 19, 20],
+    [1, 2, 4, 5, 6, 7, 10, 11, 12, 14, 15, 17, 18, 19, 20],
+    [1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 17, 19, 20],
+    [1, 2, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 17, 18, 20],
+    [1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20],
+    [1, 2, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15, 16, 17, 20],
+    [1, 2, 4, 5, 6, 8, 10, 11, 13, 14, 15, 16, 18, 19, 20],
+    [1, 2, 4, 5, 6, 8, 11, 12, 13, 14, 16, 17, 18, 19, 20],
+    [1, 2, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19],
+    [1, 2, 4, 5, 6, 9, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18, 20],
+    [1, 2, 4, 5, 7, 8, 9, 10, 11, 13, 14, 17, 18, 19, 20],
+    [1, 2, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15, 18, 19, 20],
+    [1, 2, 4, 5, 7, 8, 10, 12, 14, 15, 16, 17, 18, 19, 20],
+    [1, 2, 4, 5, 7, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19],
+    [1, 2, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19],
+    [1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 15, 16, 17, 19, 20],
+    [1, 2, 4, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 20],
+    [1, 2, 4, 6, 7, 8, 9, 10, 13, 14, 16, 17, 18, 19, 20],
+    [1, 2, 4, 6, 7, 8, 9, 12, 13, 14, 15, 16, 18, 19, 20],
+    [1, 2, 4, 6, 7, 8, 10, 12, 13, 14, 15, 17, 18, 19, 20],
+    [1, 2, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19],
+    [1, 2, 4, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19],
+    [1, 2, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19],
+    [1, 2, 4, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 2, 4, 7, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20],
+    [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 14, 17, 18, 19, 20],
+    [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 20],
+    [1, 2, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 18, 19, 20],
+    [1, 2, 5, 6, 7, 8, 10, 11, 13, 14, 15, 16, 17, 19, 20],
+    [1, 2, 5, 6, 7, 9, 10, 12, 13, 14, 15, 16, 18, 19, 20],
+    [1, 2, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 18, 19, 20],
+    [1, 2, 5, 6, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19, 20],
+    [1, 2, 5, 6, 8, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20],
+    [1, 2, 5, 7, 8, 9, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [1, 2, 5, 7, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20],
+    [1, 2, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20],
+    [1, 2, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19, 20],
+    [1, 2, 6, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 19, 20],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 16, 18, 19],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 17, 18, 20],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 13, 15, 17, 18, 19, 20],
+    [1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17],
+    [1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15, 16, 18, 20],
+    [1, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 18, 19],
+    [1, 3, 4, 5, 6, 7, 8, 9, 12, 14, 16, 17, 18, 19, 20],
+    [1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 18, 20],
+    [1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 17, 19],
+    [1, 3, 4, 5, 6, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20],
+    [1, 3, 4, 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 18, 19],
+    [1, 3, 4, 5, 6, 7, 8, 10, 12, 14, 15, 16, 18, 19, 20],
+    [1, 3, 4, 5, 6, 7, 9, 10, 11, 12, 15, 16, 17, 19, 20],
+    [1, 3, 4, 5, 6, 7, 9, 10, 12, 14, 15, 16, 17, 18, 19],
+    [1, 3, 4, 5, 6, 7, 9, 11, 12, 14, 15, 17, 18, 19, 20],
+    [1, 3, 4, 5, 6, 7, 9, 12, 13, 14, 16, 17, 18, 19, 20],
+    [1, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15, 17, 18, 20],
+    [1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    [1, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 16, 18, 19],
+    [1, 3, 4, 5, 6, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19],
+    [1, 3, 4, 5, 6, 8, 9, 12, 13, 14, 16, 17, 18, 19, 20],
+    [1, 3, 4, 5, 6, 8, 10, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20],
+    [1, 3, 4, 5, 6, 9, 10, 11, 13, 15, 16, 17, 18, 19, 20],
+    [1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 17, 19, 20],
+    [1, 3, 4, 5, 7, 8, 9, 12, 14, 15, 16, 17, 18, 19, 20],
+    [1, 3, 4, 5, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 20],
+    [1, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20],
+    [1, 3, 4, 5, 7, 9, 10, 11, 13, 14, 15, 16, 17, 18, 20],
+    [1, 3, 4, 5, 8, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20],
+    [1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19],
+    [1, 3, 4, 6, 7, 8, 9, 10, 12, 13, 14, 17, 18, 19, 20],
+    [1, 3, 4, 6, 7, 8, 9, 10, 12, 13, 15, 16, 17, 19, 20],
+    [1, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 17, 18, 19, 20],
+    [1, 3, 4, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 3, 4, 6, 7, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20],
+    [1, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20],
+    [1, 3, 4, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 20],
+    [1, 3, 4, 6, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19, 20],
+    [1, 3, 4, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20],
+    [1, 3, 4, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 19, 20],
+    [1, 3, 4, 7, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19],
+    [1, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 18, 19, 20],
+    [1, 3, 5, 6, 7, 8, 9, 11, 12, 13, 15, 16, 17, 18, 19],
+    [1, 3, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 19, 20],
+    [1, 3, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 3, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 18, 20],
+    [1, 3, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19],
+    [1, 3, 5, 6, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20],
+    [1, 3, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20],
+    [1, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 20],
+    [1, 3, 5, 7, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [1, 3, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 20],
+    [1, 3, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20],
+    [1, 3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20],
+    [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18],
+    [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 19, 20],
+    [1, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 16, 17, 18, 20],
+    [1, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 16, 17, 19, 20],
+    [1, 4, 5, 6, 7, 8, 9, 10, 14, 15, 16, 17, 18, 19, 20],
+    [1, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 17, 18, 19],
+    [1, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 17, 19, 20],
+    [1, 4, 5, 6, 8, 9, 10, 11, 12, 15, 16, 17, 18, 19, 20],
+    [1, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15, 16, 17, 19, 20],
+    [1, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 4, 5, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20],
+    [1, 4, 5, 7, 8, 9, 10, 12, 13, 15, 16, 17, 18, 19, 20],
+    [1, 4, 5, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20],
+    [1, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17, 18, 19, 20],
+    [1, 4, 6, 7, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20],
+    [1, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19],
+    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 17, 18, 20],
+    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 18, 19, 20],
+    [2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15, 17, 19, 20],
+    [2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16, 18, 20],
+    [2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 16, 17, 19, 20],
+    [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18],
+    [2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 14, 15, 17, 18, 19],
+    [2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 16, 17, 18, 19, 20],
+    [2, 3, 4, 5, 6, 7, 8, 11, 12, 14, 15, 16, 17, 19, 20],
+    [2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 18],
+    [2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 16, 19, 20],
+    [2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 16, 17, 19],
+    [2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 16, 17, 18, 20],
+    [2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 20],
+    [2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 16, 17, 18, 19],
+    [2, 3, 4, 5, 6, 7, 9, 10, 13, 14, 15, 16, 18, 19, 20],
+    [2, 3, 4, 5, 6, 7, 11, 12, 13, 15, 16, 17, 18, 19, 20],
+    [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18],
+    [2, 3, 4, 5, 6, 8, 9, 10, 12, 14, 15, 17, 18, 19, 20],
+    [2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 16, 18, 19, 20],
+    [2, 3, 4, 5, 6, 8, 11, 13, 14, 15, 16, 17, 18, 19, 20],
+    [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 20],
+    [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 20],
+    [2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 18, 19, 20],
+    [2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19],
+    [2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 17, 18, 19, 20],
+    [2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 19, 20],
+    [2, 3, 4, 5, 7, 8, 10, 11, 13, 15, 16, 17, 18, 19, 20],
+    [2, 3, 4, 5, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 20],
+    [2, 3, 4, 5, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20],
+    [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19],
+    [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 20],
+    [2, 3, 4, 6, 7, 8, 9, 10, 11, 14, 15, 16, 18, 19, 20],
+    [2, 3, 4, 6, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19],
+    [2, 3, 4, 6, 7, 8, 9, 11, 13, 15, 16, 17, 18, 19, 20],
+    [2, 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 16, 17, 19, 20],
+    [2, 3, 4, 6, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20],
+    [2, 3, 4, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 20],
+    [2, 3, 5, 6, 7, 8, 9, 10, 11, 14, 16, 17, 18, 19, 20],
+    [2, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 20],
+    [2, 3, 5, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19],
+    [2, 3, 5, 6, 7, 9, 10, 12, 13, 15, 16, 17, 18, 19, 20],
+    [2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19],
+    [2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 15, 17, 18, 19, 20],
+    [2, 3, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20],
+    [2, 3, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [2, 3, 6, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18, 19, 20],
+    [2, 3, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19],
+    [2, 3, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 18, 19, 20],
+    [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18, 19],
+    [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19],
+    [2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15, 16, 17, 18, 19],
+    [2, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 20],
+    [2, 4, 5, 6, 7, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [2, 4, 5, 6, 8, 9, 10, 11, 13, 14, 16, 17, 18, 19, 20],
+    [2, 4, 5, 6, 8, 9, 11, 12, 13, 14, 15, 16, 18, 19, 20],
+    [2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 19, 20],
+    [2, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 20],
+    [2, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20],
+    [2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 20],
+    [2, 4, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20],
+    [2, 5, 6, 7, 8, 9, 10, 12, 13, 14, 16, 17, 18, 19, 20],
+    [2, 5, 6, 7, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20],
+    [3, 4, 5, 6, 7, 8, 9, 10, 11, 15, 16, 17, 18, 19, 20],
+    [3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 19, 20],
+    [3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 20],
+    [3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 18, 19, 20],
+    [3, 4, 5, 6, 7, 9, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 19, 20],
+    [3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19],
+    [3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 20],
+    [3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20],
+    [3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20],
+    [3, 5, 6, 7, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    [3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20],
+    [4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 17, 18, 19, 20],
+    [4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20],
+    [4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20]
+],
+      6: [
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 17, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 18],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 14, 16, 17, 18],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 15, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 14, 15, 16, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 8, 12, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 16, 18],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 14, 15, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 15, 16, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 9, 11, 12, 13, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 7, 10, 11, 13, 14, 15, 16, 17, 19],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 16, 17, 19],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 14, 15, 16, 17, 18],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 15, 16, 18, 19],
+    [1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15, 17, 18],
+    [1, 2, 3, 4, 5, 6, 9, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 17, 19],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15, 16, 18],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 16, 18, 19],
+    [1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 15, 16, 18, 19],
+    [1, 2, 3, 4, 5, 7, 8, 10, 11, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19],
+    [1, 2, 3, 4, 5, 7, 10, 11, 12, 13, 14, 15, 17, 18, 19],
+    [1, 2, 3, 4, 5, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19],
+    [1, 2, 3, 4, 5, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 13, 15, 16, 17, 18],
+    [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 14, 15, 17, 18, 19],
+    [1, 2, 3, 4, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 19],
+    [1, 2, 3, 4, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 19],
+    [1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 16, 18, 19],
+    [1, 2, 3, 4, 6, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19],
+    [1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19],
+    [1, 2, 3, 4, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19],
+    [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 18, 19],
+    [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 15, 16, 17, 19],
+    [1, 2, 3, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16, 17, 19],
+    [1, 2, 3, 5, 6, 7, 8, 9, 12, 13, 14, 15, 17, 18, 19],
+    [1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 19],
+    [1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 15, 16, 17, 18, 19],
+    [1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18],
+    [1, 2, 3, 5, 7, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19],
+    [1, 2, 3, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 3, 6, 7, 8, 9, 10, 12, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 3, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 17, 18],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 14, 16, 17, 18, 19],
+    [1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15, 16, 17, 18],
+    [1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 17, 18, 19],
+    [1, 2, 4, 5, 6, 7, 9, 10, 12, 13, 14, 16, 17, 18, 19],
+    [1, 2, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15, 16, 18, 19],
+    [1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 17, 19],
+    [1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15, 16, 18, 19],
+    [1, 2, 4, 5, 6, 8, 10, 11, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 4, 5, 7, 8, 9, 10, 12, 13, 15, 16, 17, 18, 19],
+    [1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19],
+    [1, 2, 4, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 4, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 18, 19],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 17, 18, 19],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 19],
+    [1, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17, 19],
+    [1, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18],
+    [1, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19],
+    [1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18],
+    [1, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19],
+    [1, 3, 4, 5, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19],
+    [1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18],
+    [1, 3, 4, 6, 7, 8, 9, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 3, 4, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19],
+    [1, 3, 5, 6, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19],
+    [1, 3, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 18, 19],
+    [1, 3, 5, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19],
+    [1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19],
+    [1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19],
+    [1, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19],
+    [1, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19],
+    [1, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19],
+    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 19],
+    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18],
+    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 15, 16, 17, 18, 19],
+    [2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 16, 17, 18, 19],
+    [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 18, 19],
+    [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 17, 19],
+    [2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 17, 19],
+    [2, 3, 4, 5, 6, 7, 10, 11, 12, 14, 15, 16, 17, 18, 19],
+    [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    [2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 16, 17, 18, 19],
+    [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 19],
+    [2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 19],
+    [2, 3, 4, 5, 7, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19],
+    [2, 3, 4, 6, 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19],
+    [2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17, 18, 19],
+    [2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 18, 19],
+    [2, 3, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+    [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19],
+    [2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    [2, 4, 5, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19],
+    [3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 18, 19],
+    [3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19],
+    [3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19]
+],
+      7: [
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17],
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17],
+    [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 17, 18],
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 15, 16, 17, 18],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 16, 17, 18],
+    [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    [1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14, 15, 17, 18],
+    [1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14, 15, 16, 18],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18],
+    [1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17, 18],
+    [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18],
+    [1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 18],
+    [1, 2, 3, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16, 17, 18],
+    [1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 18],
+    [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18],
+    [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18],
+    [1, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 16, 17, 18],
+    [1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18],
+    [1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18],
+    [2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 18],
+    [2, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18],
+    [2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+],
+      8: [ 
+    [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17],
+    [1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17],
+    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17],
+    [1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17],
+    [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 17],
+    [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+]
+    };
+
+    function setStrategy(n) {
+      strategy = n;
+      const GOLD = ['bg-[#fbbf24]', 'hover:bg-[#f59e0b]', 'text-[#111827]', 'border-[#fbbf24]'];
+
+      document.querySelectorAll('[id^="strategy-"]').forEach(btn => {
+        btn.classList.remove(...GOLD);
+        btn.classList.add('bg-gray-200', 'dark:bg-gray-700', 'border-transparent');
+      });
+      
+      const selectedBtn = document.getElementById(`strategy-${n}`);
+      selectedBtn.classList.remove('bg-gray-200', 'dark:bg-gray-700', 'border-transparent');
+      selectedBtn.classList.add(...GOLD);
+      
+      document.getElementById('strategy-count').textContent = n;
+      document.getElementById('strategy-count2').textContent = n;
+      
+      selected = [];
+      atualizarGrade();
+      document.getElementById('result').innerHTML = '';
+      document.getElementById('result-container').classList.remove('opacity-100', 'h-auto');
+      document.getElementById('result-container').classList.add('opacity-0', 'h-0');
+    }
+
+    function atualizarGrade() {
+      const grid = document.getElementById('grid');
+      grid.innerHTML = '';
+      grid.className = 'grid grid-cols-5 gap-2';
+      
+      const total = 25;
+      for (let i = 1; i <= total; i++) {
+        const btn = document.createElement('button');
+        btn.textContent = i < 10 ? '0' + i : i;
+        btn.className = 'py-2 px-3 font-medium rounded-md bg-gray-200 hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-[#fbbf24] transition-colors';
+        btn.onclick = () => toggleDezena(i, btn);
+        grid.appendChild(btn);
+      }
+      
+      updateSelectionCount();
+    }
+
+    function toggleDezena(num, btn) {
+      const index = selected.indexOf(num);
+      if (index === -1) {
+        if (selected.length >= strategy) {
+          showNotification(`Você deve excluir exatamente ${strategy} dezenas.`);
+          return;
+        }
+        selected.push(num);
+        btn.classList.remove('bg-gray-200', 'hover:bg-gray-300', 'dark:bg-gray-700', 'dark:hover:bg-gray-600');
+        btn.classList.add('bg-[#fbbf24]', 'hover:bg-[#f59e0b]', 'text-[#111827]');
+      } else {
+        selected.splice(index, 1);
+        btn.classList.remove('bg-[#fbbf24]', 'hover:bg-[#f59e0b]', 'text-[#111827]');
+        btn.classList.add('bg-gray-200', 'hover:bg-gray-300', 'dark:bg-gray-700', 'dark:hover:bg-gray-600');
+      }
+      
+      updateSelectionCount();
+    }
+    
+    function updateSelectionCount() {
+      document.getElementById('selection-count').textContent = selected.length;
+    }
+
+    function showNotification(message) {
+      const notification = document.getElementById('notification');
+      const notificationMsg = document.getElementById('notification-msg');
+      
+      notificationMsg.textContent = message;
+      notification.classList.remove('translate-y-[-100px]', 'opacity-0');
+      notification.classList.add('translate-y-0', 'opacity-100');
+      
+      setTimeout(hideNotification, 4000);
+    }
+    
+    function hideNotification() {
+      const notification = document.getElementById('notification');
+      notification.classList.remove('translate-y-0', 'opacity-100');
+      notification.classList.add('translate-y-[-100px]', 'opacity-0');
+    }
+
+    async function gerarJogos() {
+      if (selected.length !== strategy) {
+        showNotification(`Selecione exatamente ${strategy} dezenas para excluir.`);
+        return;
+      }
+      
+      // Show result container and loading state
+      const resultContainer = document.getElementById('result-container');
+      resultContainer.classList.remove('opacity-0', 'h-0');
+      resultContainer.classList.add('opacity-100', 'h-auto');
+      
+      document.getElementById('loading').style.display = 'block';
+      document.getElementById('result').innerHTML = '';
+      
+      // Hide stats when regenerating games
+      document.getElementById('stats-container').classList.add('hidden');
+      
+      // Simulate a short delay for visual feedback
+      await new Promise(resolve => setTimeout(resolve, 500));
+      
+      const fixas = [];
+      for (let i = 1; i <= 25; i++) {
+        if (!selected.includes(i)) fixas.push(i);
+      }
+      
+      const matriz = matrizesPorEstrategia[strategy];
+      if (!matriz || matriz.length === 0) {
+        showNotification('Matriz não disponível.');
+        document.getElementById('loading').style.display = 'none';
+        return;
+      }
+
+      let saida = '';
+      currentGames = []; // Reset current games
+      
+      matriz.forEach((comb) => {
+        const jogo = comb.map(pos => fixas[pos - 1]);
+        jogo.sort((a, b) => a - b);
+        currentGames.push(jogo); // Store for statistics
+        const formattedJogo = jogo.map(num => num < 10 ? '0' + num : num).join(' ');
+        saida += `<div class="py-1 border-b border-gray-200 dark:border-gray-700 leading-relaxed">${formattedJogo}</div>`;
+      });
+
+      document.getElementById('loading').style.display = 'none';
+      document.getElementById('result').innerHTML = saida;
+    }
+
+    function downloadTxt() {
+      // Get content directly from the generated games, not from displayed HTML
+      const resultDiv = document.getElementById('result');
+      if (!resultDiv.textContent.trim()) {
+        showNotification('Nenhum jogo gerado.');
+        return;
+      }
+      
+      // Get all the combinations directly
+      const fixas = [];
+      for (let i = 1; i <= 25; i++) {
+        if (!selected.includes(i)) fixas.push(i);
+      }
+      
+      const matriz = matrizesPorEstrategia[strategy];
+      let content = '';
+      
+      matriz.forEach((comb) => {
+        const jogo = comb.map(pos => fixas[pos - 1]);
+        jogo.sort((a, b) => a - b);
+        const formattedJogo = jogo.map(num => num < 10 ? '0' + num : num).join(' ');
+        content += formattedJogo + '\n';
+      });
+      
+      const blob = new Blob([content], { type: 'text/plain' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'jogos-lotofacil.txt';
+      link.click();
+    }
+    
+    function toggleHelp() {
+      const modal = document.getElementById('help-modal');
+      if (modal.classList.contains('hidden')) {
+        modal.classList.remove('hidden');
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+    
+    function toggleStats() {
+      const statsContainer = document.getElementById('stats-container');
+      if (statsContainer.classList.contains('hidden')) {
+        statsContainer.classList.remove('hidden');
+        generateStats();
+      } else {
+        statsContainer.classList.add('hidden');
+      }
+    }
+    
+    function generateStats() {
+      if (currentGames.length === 0) return;
+      
+      // Count frequency of each number
+      const frequency = {};
+      for (let i = 1; i <= 25; i++) {
+        frequency[i] = 0;
+      }
+      
+      currentGames.forEach(game => {
+        game.forEach(num => {
+          frequency[num]++;
+        });
+      });
+      
+      // Create chart
+      const chartContainer = document.getElementById('stats-chart');
+      chartContainer.innerHTML = '';
+      
+      // Find max frequency for scaling
+      const maxFreq = Math.max(...Object.values(frequency));
+      
+      // Generate bars
+      for (let i = 1; i <= 25; i++) {
+        const freq = frequency[i];
+        const percent = (freq / maxFreq) * 100;
+        const height = Math.max(10, percent); // Min height for visibility
+        
+        const bar = document.createElement('div');
+        bar.className = 'number-bar flex flex-col items-center';
+        bar.innerHTML = `
+          <div class="text-xs ${selected.includes(i) ? 'text-red-500 dark:text-red-400' : 'text-[#fbbf24]'} font-bold">${freq}</div>
+          <div class="w-full ${selected.includes(i) ? 'bg-red-500 dark:bg-red-700' : 'bg-[#fbbf24]'} rounded-t" style="height: ${height}%"></div>
+          <div class="text-xs mt-1 ${selected.includes(i) ? 'text-red-500 dark:text-red-400 font-bold' : ''}">${i < 10 ? '0' + i : i}</div>
+        `;
+        chartContainer.appendChild(bar);
+      }
+    }
+    
+    function copyToClipboard() {
+      if (currentGames.length === 0) {
+        showNotification('Nenhum jogo gerado para copiar.');
+        return;
+      }
+      
+      // Format games for clipboard
+      let content = '';
+      currentGames.forEach(game => {
+        const formattedGame = game.map(num => num < 10 ? '0' + num : num).join(' ');
+        content += formattedGame + '\n';
+      });
+      
+      // Método alternativo que funciona tanto em celulares quanto em PCs
+      try {
+        // Tenta usar a API Clipboard moderna primeiro
+        navigator.clipboard.writeText(content)
+          .then(() => {
+            showNotification('Jogos copiados para a área de transferência.');
+          })
+          .catch(err => {
+            // Se falhar, usa o método alternativo
+            fallbackCopyToClipboard(content);
+          });
+      } catch (err) {
+        // Para navegadores que não suportam a API Promise-based
+        fallbackCopyToClipboard(content);
+      }
+    }
+    
+    function fallbackCopyToClipboard(text) {
+      // Cria um elemento textarea temporário
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      
+      // Configura o textarea para ficar fora da tela
+      textArea.style.position = 'fixed';
+      textArea.style.left = '-999999px';
+      textArea.style.top = '-999999px';
+      document.body.appendChild(textArea);
+      
+      // Preserva a posição atual da página
+      const scrollPos = window.pageYOffset || document.documentElement.scrollTop;
+      
+      // Seleciona e copia o texto
+      textArea.focus();
+      textArea.select();
+      
+      let success = false;
+      try {
+        success = document.execCommand('copy');
+        if (success) {
+          showNotification('Jogos copiados para a área de transferência.');
+        } else {
+          showNotification('Não foi possível copiar. Por favor, tente manualmente (selecione e use Ctrl+C/Cmd+C).');
+        }
+      } catch (err) {
+        showNotification('Erro ao copiar: ' + err);
+      }
+      
+      // Remove o textarea temporário
+      document.body.removeChild(textArea);
+      
+      // Restaura a posição da rolagem
+      window.scrollTo(0, scrollPos);
+    }
+
+    // Initialize the application
+    setStrategy(5);
+  </script>
+<script>
+  // Registra o service worker (permite instalar o app e abrir como aplicativo)
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>
